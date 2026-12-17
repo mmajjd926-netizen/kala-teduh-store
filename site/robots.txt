@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mmajjd926-netizen.github.io/kala-teduh-store/sitemap.xml

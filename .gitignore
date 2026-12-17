@@ -1,0 +1,9 @@
+.tmp/
+render/t/
+render/t2/
+render/out/
+render/out2/
+render/*.log
+render/__pycache__/
+node_modules/
+PROGRESS.md

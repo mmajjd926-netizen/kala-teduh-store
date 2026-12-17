@@ -1,0 +1,1 @@
+{ "name": "store-tests", "private": true, "type": "module", "scripts": { "test": "node logic.test.mjs && node browser.test.mjs" }, "devDependencies": { "axe-core": "^4.10.0", "playwright": "^1.50.0" } }

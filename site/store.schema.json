@@ -1,0 +1,390 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Store file",
+ "type": "object",
+ "required": [
+  "store",
+  "categories",
+  "colors",
+  "products"
+ ],
+ "$defs": {
+  "text": {
+   "description": "One text, or one text per language",
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    }
+   ]
+  }
+ },
+ "properties": {
+  "$schema": {
+   "type": "string"
+  },
+  "store": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "$ref": "#/$defs/text"
+    },
+    "demo": {
+     "type": "boolean",
+     "description": "Shows the demo notice. Set to false when you open for real."
+    },
+    "tagline": {
+     "$ref": "#/$defs/text"
+    },
+    "description": {
+     "$ref": "#/$defs/text"
+    },
+    "siteUrl": {
+     "type": "string",
+     "description": "Public address, ending with /"
+    },
+    "currency": {
+     "type": "string",
+     "description": "IDR, KRW, USD…",
+     "pattern": "^[A-Z]{3}$"
+    },
+    "defaultLanguage": {
+     "type": "string"
+    },
+    "languages": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "orderPrefix": {
+     "type": "string",
+     "description": "Letters in front of the order number"
+    },
+    "announcement": {
+     "$ref": "#/$defs/text"
+    }
+   },
+   "required": [
+    "name",
+    "currency",
+    "defaultLanguage",
+    "languages"
+   ]
+  },
+  "contact": {
+   "type": "object",
+   "properties": {
+    "whatsapp": {
+     "type": "string",
+     "description": "Digits only with country code, e.g. 62812…",
+     "pattern": "^([1-9][0-9]{7,14})?$"
+    },
+    "email": {
+     "type": "string"
+    },
+    "instagram": {
+     "type": "string"
+    },
+    "address": {
+     "$ref": "#/$defs/text"
+    },
+    "hours": {
+     "$ref": "#/$defs/text"
+    }
+   }
+  },
+  "hero": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "$ref": "#/$defs/text"
+    },
+    "text": {
+     "$ref": "#/$defs/text"
+    },
+    "imageDay": {
+     "type": "string"
+    },
+    "imageNight": {
+     "type": "string"
+    }
+   }
+  },
+  "colors": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "$ref": "#/$defs/text"
+     },
+     "swatch": {
+      "type": "string",
+      "description": "Colour code",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+     }
+    },
+    "required": [
+     "name",
+     "swatch"
+    ]
+   }
+  },
+  "categories": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "$ref": "#/$defs/text"
+     },
+     "image": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "image"
+    ]
+   }
+  },
+  "shelves": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "$ref": "#/$defs/text"
+     },
+     "show": {
+      "description": "new, promo, bestseller, or a list of product slugs",
+      "anyOf": [
+       {
+        "enum": [
+         "new",
+         "promo",
+         "bestseller"
+        ]
+       },
+       {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      ]
+     }
+    },
+    "required": [
+     "title",
+     "show"
+    ]
+   }
+  },
+  "products": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "slug": {
+      "type": "string",
+      "description": "Name in the web address",
+      "pattern": "^[a-z0-9-]+$"
+     },
+     "category": {
+      "type": "string"
+     },
+     "name": {
+      "$ref": "#/$defs/text"
+     },
+     "description": {
+      "$ref": "#/$defs/text"
+     },
+     "price": {
+      "type": "number",
+      "description": "Plain number, no dots",
+      "minimum": 0
+     },
+     "salePrice": {
+      "type": "number",
+      "description": "Lower price during a promo",
+      "minimum": 0
+     },
+     "badges": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "new",
+        "bestseller",
+        "promo"
+       ]
+      }
+     },
+     "added": {
+      "type": "string",
+      "description": "2026-12-31",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "keywords": {
+      "type": "string",
+      "description": "Extra search words"
+     },
+     "options": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "type": {
+         "const": "color"
+        },
+        "name": {
+         "$ref": "#/$defs/text"
+        },
+        "choices": {
+         "type": "array",
+         "items": {
+          "anyOf": [
+           {
+            "type": "string"
+           },
+           {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "string"
+             },
+             "label": {
+              "$ref": "#/$defs/text"
+             },
+             "priceAdd": {
+              "type": "number"
+             },
+             "soldOut": {
+              "type": "boolean"
+             }
+            },
+            "required": [
+             "id"
+            ]
+           }
+          ]
+         }
+        }
+       },
+       "required": [
+        "choices"
+       ]
+      }
+     },
+     "images": {
+      "type": "object",
+      "description": "Photo for each colour. 'mug-blue' = mug-blue-480.webp and mug-blue-820.webp; 'mug.jpg' = that file",
+      "additionalProperties": {
+       "type": "string"
+      }
+     },
+     "gallery": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "details": {
+      "anyOf": [
+       {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       {
+        "type": "object",
+        "additionalProperties": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       }
+      ]
+     },
+     "inStock": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "slug",
+     "category",
+     "name",
+     "description",
+     "price"
+    ]
+   }
+  },
+  "music": {
+   "type": "object",
+   "properties": {
+    "dayStartsAt": {
+     "type": "string",
+     "pattern": "^\\d{2}:\\d{2}$"
+    },
+    "nightStartsAt": {
+     "type": "string",
+     "pattern": "^\\d{2}:\\d{2}$"
+    },
+    "day": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "artist": {
+        "type": "string"
+       },
+       "file": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title",
+       "file"
+      ]
+     }
+    },
+    "night": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string"
+       },
+       "artist": {
+        "type": "string"
+       },
+       "file": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "title",
+       "file"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

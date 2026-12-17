@@ -1,0 +1,442 @@
+{
+  "$schema": "./store.schema.json",
+  "store": {
+    "name": "Kala Teduh",
+    "demo": true,
+    "tagline": {"id": "Keramik untuk jam-jam yang tenang", "en": "Ceramics for the quiet hours", "ko": "고요한 시간을 위한 도자기"},
+    "description": {
+      "id": "Mug, mangkuk, vas, dan lampu keramik. Pilih di sini, pesan lewat WhatsApp.",
+      "en": "Ceramic mugs, bowls, vases and lamps. Choose here, order on WhatsApp.",
+      "ko": "머그, 그릇, 화병, 조명까지. 여기서 고르고 WhatsApp으로 주문하세요."
+    },
+    "siteUrl": "https://mmajjd926-netizen.github.io/kala-teduh-store/",
+    "currency": "IDR",
+    "defaultLanguage": "id",
+    "languages": ["id", "en", "ko"],
+    "orderPrefix": "KT",
+    "announcement": {"id": "Pesanan sebelum 14.00 dikirim hari yang sama", "en": "Order before 2 pm for same-day dispatch", "ko": "오후 2시 이전 주문은 당일 발송"}
+  },
+  "contact": {
+    "whatsapp": "",
+    "email": "halo@example.com",
+    "instagram": "",
+    "address": {"id": "Jl. Contoh No. 1, Bandung (alamat contoh)", "en": "Jl. Contoh No. 1, Bandung (sample address)", "ko": "반둥 Jl. Contoh 1번지 (예시 주소)"},
+    "hours": {"id": "Senin–Sabtu, 09.00–17.00 WIB", "en": "Monday–Saturday, 9:00–17:00 (UTC+7)", "ko": "월–토 9:00–17:00 (UTC+7)"}
+  },
+  "hero": {
+    "title": {"id": "Keramik untuk jam-jam yang tenang", "en": "Ceramics for the quiet hours", "ko": "고요한 시간을 위한 도자기"},
+    "text": {
+      "id": "Dari teh pertama sampai lampu terakhir. Pilih di sini, lalu kirim pesanan Anda lewat WhatsApp.",
+      "en": "From the first tea to the last lamp. Choose here, then send your order on WhatsApp.",
+      "ko": "첫 차 한 잔부터 마지막 불빛까지. 여기서 고르고 WhatsApp으로 주문하세요."
+    },
+    "imageDay": "hero-day",
+    "imageNight": "hero-night"
+  },
+  "colors": {
+    "celadon": {"name": {"id": "Seladon", "en": "Celadon", "ko": "청자색"}, "swatch": "#86B3A0"},
+    "cobalt": {"name": {"id": "Kobalt", "en": "Cobalt", "ko": "코발트"}, "swatch": "#2346B4"},
+    "porcelain": {"name": {"id": "Porselen", "en": "Porcelain", "ko": "백자색"}, "swatch": "#F4F4EE"},
+    "persimmon": {"name": {"id": "Kesemek", "en": "Persimmon", "ko": "감색"}, "swatch": "#D2502A"},
+    "ink": {"name": {"id": "Tinta", "en": "Ink", "ko": "먹색"}, "swatch": "#2B3438"},
+    "sand": {"name": {"id": "Pasir", "en": "Sand", "ko": "모래색"}, "swatch": "#CBB48C"},
+    "butter": {"name": {"id": "Mentega", "en": "Butter", "ko": "버터"}, "swatch": "#E6B84A"},
+    "moss": {"name": {"id": "Lumut", "en": "Moss", "ko": "이끼색"}, "swatch": "#5F7A42"}
+  },
+  "categories": [
+    {"id": "drink", "name": {"id": "Minum", "en": "Drinkware", "ko": "컵·다기"}, "image": "ambang-celadon"},
+    {"id": "table", "name": {"id": "Meja makan", "en": "Tableware", "ko": "식기"}, "image": "bulan-celadon"},
+    {"id": "vase", "name": {"id": "Vas", "en": "Vases", "ko": "화병"}, "image": "cincin-moss"},
+    {"id": "light", "name": {"id": "Cahaya & hadiah", "en": "Light & gifts", "ko": "조명·선물"}, "image": "jamur-persimmon"}
+  ],
+  "shelves": [
+    {"title": {"id": "Baru dari tungku", "en": "Fresh from the kiln", "ko": "가마에서 막 나온"}, "show": "new"},
+    {"title": {"id": "Harga khusus", "en": "On promo", "ko": "할인 중"}, "show": "promo"}
+  ],
+  "products": [
+    {
+      "slug": "pagi",
+      "category": "drink",
+      "name": {"id": "Mug Pagi", "en": "Pagi Mug", "ko": "파기 머그"},
+      "description": {
+        "id": "Mug untuk teguk pertama hari ini. Gagangnya muat empat jari, dan kaki tanah liatnya dibiarkan tanpa glasir supaya tidak licin di meja.",
+        "en": "A mug for the first sip of the day. The handle fits four fingers, and the bare clay foot grips the table.",
+        "ko": "하루의 첫 모금을 위한 머그. 네 손가락이 편하게 들어가는 손잡이, 유약을 바르지 않은 흙 굽은 테이블에서 미끄러지지 않습니다."
+      },
+      "price": 145000,
+      "badges": ["bestseller"],
+      "added": "2026-09-12",
+      "keywords": "cangkir gelas kopi teh cup coffee 컵 커피",
+      "options": [
+        {"type": "color", "choices": ["cobalt", "persimmon", "celadon"]},
+        {
+          "name": {"id": "Ukuran", "en": "Size", "ko": "크기"},
+          "choices": [{"id": "250", "label": "250 ml"}, {"id": "350", "label": "350 ml", "priceAdd": 25000}]
+        }
+      ],
+      "images": {"cobalt": "pagi-cobalt", "persimmon": "pagi-persimmon", "celadon": "pagi-celadon"},
+      "gallery": ["pagi-top", "pagi-macro"],
+      "details": {
+        "id": ["Batu (stoneware), glasir aman untuk makanan", "Aman untuk microwave dan mesin cuci piring", "Tinggi 9,5 cm (250 ml) atau 11 cm (350 ml)"],
+        "en": ["Stoneware with a food-safe glaze", "Microwave and dishwasher safe", "9.5 cm tall (250 ml) or 11 cm (350 ml)"],
+        "ko": ["스톤웨어, 식품용 유약", "전자레인지·식기세척기 사용 가능", "높이 9.5cm(250ml) / 11cm(350ml)"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "embun",
+      "category": "drink",
+      "name": {"id": "Gelas Embun", "en": "Embun Faceted Cups", "ko": "엠분 각잔"},
+      "description": {
+        "id": "Dua gelas bersisi sepuluh, tinggi dan pendek. Sisinya dipotong tangan, jadi cahaya jatuh sedikit berbeda di tiap bidang.",
+        "en": "A tall and a short ten-sided cup. The facets are cut by hand, so each one catches the light a little differently.",
+        "ko": "높은 잔과 낮은 잔, 열 개의 면을 손으로 깎은 한 쌍. 면마다 빛이 조금씩 다르게 머뭅니다."
+      },
+      "price": 168000,
+      "badges": ["new"],
+      "added": "2026-12-08",
+      "keywords": "tumbler cangkir teh tea cup 컵 잔",
+      "options": [{"type": "color", "choices": ["celadon", "cobalt", "sand"]}],
+      "images": {"celadon": "embun-celadon", "cobalt": "embun-cobalt", "sand": "embun-sand"},
+      "gallery": ["embun-top", "embun-macro"],
+      "details": {
+        "id": [
+          "Satu gelas tinggi 280 ml, satu gelas pendek 180 ml",
+          "Gelas pendek selalu berwarna porselen",
+          "Tanpa gagang: tuang minuman panas tiga perempat penuh"
+        ],
+        "en": [
+          "One tall cup (280 ml), one short cup (180 ml)",
+          "The short cup always comes in porcelain white",
+          "No handle: fill three-quarters for hot drinks"
+        ],
+        "ko": ["높은 잔 280ml, 낮은 잔 180ml", "낮은 잔은 항상 백자색입니다", "손잡이가 없어 뜨거운 음료는 3/4만 채우세요"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "ambang",
+      "category": "drink",
+      "name": {"id": "Teko Ambang", "en": "Ambang Teapot", "ko": "암방 찻주전자"},
+      "description": {
+        "id": "Teko bundar dengan gagang rotan melengkung yang tetap sejuk saat teh masih panas. Ceratnya menuang tanpa menetes.",
+        "en": "A round teapot with an arched cane handle that stays cool while the tea stays hot. The spout is shaped to pour without dripping.",
+        "ko": "둥근 몸통에 등나무 손잡이를 올린 찻주전자. 차는 뜨겁게, 손잡이는 시원하게. 물이 흐르지 않도록 다듬은 주구."
+      },
+      "price": 389000,
+      "badges": ["bestseller"],
+      "added": "2026-08-20",
+      "keywords": "teapot teh tea poci 차 주전자 다기",
+      "options": [
+        {"type": "color", "choices": ["celadon", "ink"]},
+        {
+          "name": {"id": "Ukuran", "en": "Size", "ko": "크기"},
+          "choices": [{"id": "600", "label": "600 ml"}, {"id": "900", "label": "900 ml", "priceAdd": 70000}]
+        }
+      ],
+      "images": {"celadon": "ambang-celadon", "ink": "ambang-ink"},
+      "gallery": ["ambang-top", "ambang-macro"],
+      "details": {
+        "id": ["Saringan stainless lepas-pasang sudah termasuk", "Gagang rotan: cuci dengan tangan", "Tidak untuk kompor"],
+        "en": ["Removable stainless strainer included", "Cane handle: wash by hand", "Not for use on a stove"],
+        "ko": ["탈착식 스테인리스 거름망 포함", "등나무 손잡이: 손세척", "직화 사용 불가"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "seduh",
+      "category": "drink",
+      "name": {"id": "Set Seduh", "en": "Seduh Pour-over Set", "ko": "스두 드리퍼 세트"},
+      "description": {
+        "id": "Corong seduh dan mug lurus yang pas satu sama lain. Alur di dalam corong membantu air turun merata.",
+        "en": "A cone dripper and a straight mug made to sit together. Ridges inside the cone help the water drain evenly.",
+        "ko": "딱 맞게 포개지는 원뿔 드리퍼와 일자 머그. 안쪽 결이 물을 고르게 내려 줍니다."
+      },
+      "price": 275000,
+      "salePrice": 235000,
+      "badges": ["promo"],
+      "added": "2026-07-02",
+      "keywords": "kopi coffee dripper v60 커피 핸드드립",
+      "options": [{"type": "color", "choices": ["ink", "persimmon", "porcelain"]}],
+      "images": {"ink": "seduh-ink", "persimmon": "seduh-persimmon", "porcelain": "seduh-porcelain"},
+      "gallery": ["seduh-top", "seduh-macro"],
+      "details": {
+        "id": ["Untuk kertas saring kerucut ukuran 02", "Mug 330 ml", "Kertas saring tidak termasuk"],
+        "en": ["Takes size 02 cone filters", "330 ml mug", "Paper filters not included"],
+        "ko": ["02 사이즈 원뿔형 필터 사용", "머그 330ml", "종이 필터 미포함"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "hujan",
+      "category": "table",
+      "name": {"id": "Mangkuk Hujan", "en": "Hujan Noodle Bowl", "ko": "후잔 면기"},
+      "description": {
+        "id": "Mangkuk lebar untuk mi berkuah di hari hujan. Kakinya tinggi, jadi bisa diangkat tanpa kepanasan.",
+        "en": "A wide bowl for noodle soup on rainy days. The tall foot lets you lift it without burning your fingers.",
+        "ko": "비 오는 날의 국물 면을 위한 넓은 그릇. 굽이 높아 뜨거워도 편하게 들 수 있습니다."
+      },
+      "price": 198000,
+      "added": "2026-09-30",
+      "keywords": "ramen mie mangkok bowl noodle 라면 국수 그릇",
+      "options": [
+        {"type": "color", "choices": ["ink", "cobalt", "celadon"]},
+        {
+          "name": {"id": "Ukuran", "en": "Size", "ko": "크기"},
+          "choices": [{"id": "18", "label": "18 cm"}, {"id": "21", "label": "21 cm", "priceAdd": 35000}]
+        }
+      ],
+      "images": {"ink": "hujan-ink", "cobalt": "hujan-cobalt", "celadon": "hujan-celadon"},
+      "gallery": ["hujan-top", "hujan-macro"],
+      "details": {
+        "id": ["Sumpit kayu di foto termasuk satu pasang", "Aman untuk microwave dan mesin cuci piring", "Volume 800 ml atau 1.150 ml"],
+        "en": ["One pair of wooden chopsticks included", "Microwave and dishwasher safe", "Holds 800 ml or 1,150 ml"],
+        "ko": ["나무젓가락 한 벌 포함", "전자레인지·식기세척기 사용 가능", "용량 800ml / 1,150ml"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "bulan",
+      "category": "table",
+      "name": {"id": "Set Piring Bulan", "en": "Bulan Plate Set", "ko": "불란 접시 세트"},
+      "description": {
+        "id": "Piring makan, piring kecil, dan mangkuk yang ditumpuk seperti fase bulan. Cukup untuk satu orang, dari sarapan sampai makan malam.",
+        "en": "Dinner plate, side plate and bowl that stack like the phases of the moon. One person's table, breakfast to dinner.",
+        "ko": "달의 모양처럼 포개지는 큰 접시, 작은 접시, 볼. 한 사람의 아침부터 저녁까지 충분한 구성."
+      },
+      "price": 345000,
+      "badges": ["new"],
+      "added": "2026-12-02",
+      "keywords": "plate dinner piring makan 접시 식기",
+      "options": [
+        {"type": "color", "choices": ["celadon", "cobalt", "sand"]},
+        {
+          "name": {"id": "Isi", "en": "Set", "ko": "구성"},
+          "choices": [
+            {"id": "1", "label": {"id": "1 orang", "en": "1 person", "ko": "1인"}},
+            {"id": "2", "label": {"id": "2 orang", "en": "2 people", "ko": "2인"}, "priceAdd": 320000}
+          ]
+        }
+      ],
+      "images": {"celadon": "bulan-celadon", "cobalt": "bulan-cobalt", "sand": "bulan-sand"},
+      "gallery": ["bulan-top", "bulan-macro"],
+      "details": {
+        "id": ["Piring 26 cm dan 20 cm, mangkuk 12 cm", "Piring kecil selalu berwarna porselen", "Bisa ditumpuk rapat di lemari"],
+        "en": ["26 cm and 20 cm plates, 12 cm bowl", "The side plate always comes in porcelain white", "Stacks tightly in a cupboard"],
+        "ko": ["접시 26cm·20cm, 볼 12cm", "작은 접시는 항상 백자색입니다", "찬장에 빈틈없이 포개집니다"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "kerikil",
+      "category": "table",
+      "name": {"id": "Piring Kecil Kerikil", "en": "Kerikil Dish Trio", "ko": "크리킬 종지 3종"},
+      "description": {
+        "id": "Tiga piring kecil berbentuk kerikil sungai untuk sambal, kecap, atau cincin sebelum mencuci piring.",
+        "en": "Three little dishes shaped like river stones, for sambal, soy sauce, or your rings while you wash up.",
+        "ko": "강가의 조약돌을 닮은 작은 종지 세 개. 소스를 담거나, 설거지하는 동안 반지를 올려 두세요."
+      },
+      "price": 125000,
+      "salePrice": 99000,
+      "badges": ["promo"],
+      "added": "2026-06-18",
+      "keywords": "sambal kecap sauce dish 소스 종지 접시",
+      "options": [{"type": "color", "choices": ["cobalt", "moss"]}],
+      "images": {"cobalt": "kerikil-cobalt", "moss": "kerikil-moss"},
+      "gallery": ["kerikil-top", "kerikil-macro"],
+      "details": {
+        "id": ["Isi tiga: 11 cm, 9 cm, dan 7 cm", "Bentuk tiap piring sedikit berbeda", "Aman untuk mesin cuci piring"],
+        "en": ["Set of three: 11, 9 and 7 cm", "Every dish is slightly different in shape", "Dishwasher safe"],
+        "ko": ["3개 세트: 11cm, 9cm, 7cm", "모양이 조금씩 다릅니다", "식기세척기 사용 가능"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "angin",
+      "category": "vase",
+      "name": {"id": "Vas Botol Angin", "en": "Angin Bottle Vase", "ko": "앙인 병 화병"},
+      "description": {
+        "id": "Leher ramping yang menahan satu atau dua ranting tetap tegak. Berat di bawah, jadi tidak mudah terguling.",
+        "en": "A slim neck that holds one or two branches upright, with the weight kept low so it will not tip.",
+        "ko": "가는 목이 가지 한두 줄기를 곧게 잡아 주고, 무게중심이 낮아 쉽게 넘어지지 않습니다."
+      },
+      "price": 265000,
+      "added": "2026-10-11",
+      "keywords": "bunga vase flower 꽃병 화병",
+      "options": [{"type": "color", "choices": ["ink", "moss"]}],
+      "images": {"ink": "angin-ink", "moss": "angin-moss"},
+      "gallery": ["angin-top", "angin-macro"],
+      "details": {
+        "id": ["Tinggi 24 cm, mulut vas 2,5 cm", "Kedap air", "Ranting di foto tidak termasuk"],
+        "en": ["24 cm tall with a 2.5 cm opening", "Watertight", "Branches shown are not included"],
+        "ko": ["높이 24cm, 입구 2.5cm", "방수 처리", "사진 속 가지는 포함되지 않습니다"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "dal",
+      "category": "vase",
+      "name": {"id": "Guci Bulan Dal", "en": "Dal Moon Jar", "ko": "달항아리"},
+      "description": {
+        "id": "Terinspirasi guci bulan Korea: dua mangkuk yang disatukan di tengah, sengaja tidak bulat sempurna.",
+        "en": "After the Korean moon jar: two bowls joined at the waist and deliberately left a little off-round.",
+        "ko": "두 개의 사발을 허리에서 이어 붙인 달항아리. 완전히 둥글지 않은 모습을 그대로 두었습니다."
+      },
+      "price": 720000,
+      "badges": ["new"],
+      "added": "2026-12-11",
+      "keywords": "moon jar guci vas korea 백자 항아리 화병",
+      "options": [
+        {"type": "color", "choices": ["porcelain", "celadon"]},
+        {
+          "name": {"id": "Ukuran", "en": "Size", "ko": "크기"},
+          "choices": [{"id": "20", "label": "20 cm"}, {"id": "28", "label": "28 cm", "priceAdd": 430000}]
+        }
+      ],
+      "images": {"porcelain": "dal-porcelain", "celadon": "dal-celadon"},
+      "gallery": ["dal-top", "dal-macro"],
+      "details": {
+        "id": ["Dibuat satu per satu, bentuknya sedikit berbeda", "Kedap air", "Dikirim dalam peti kayu"],
+        "en": ["Made one at a time, so shapes vary slightly", "Watertight", "Shipped in a wooden crate"],
+        "ko": ["하나씩 만들어 모양이 조금씩 다릅니다", "방수 처리", "나무 상자에 담아 배송합니다"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "cincin",
+      "category": "vase",
+      "name": {"id": "Vas Cincin", "en": "Cincin Ring Vase", "ko": "친친 링 화병"},
+      "description": {
+        "id": "Vas berbentuk cincin yang membingkai apa pun di belakangnya. Cukup satu ranting kering.",
+        "en": "A ring-shaped vase that frames whatever is behind it. One dry stem is enough.",
+        "ko": "뒤에 놓인 풍경을 액자처럼 담는 고리 모양 화병. 마른 가지 하나면 충분합니다."
+      },
+      "price": 315000,
+      "added": "2026-10-27",
+      "keywords": "donut vase bunga ring 도넛 화병 꽃병",
+      "options": [{"type": "color", "choices": ["moss", "cobalt", "persimmon"]}],
+      "images": {"moss": "cincin-moss", "cobalt": "cincin-cobalt", "persimmon": "cincin-persimmon"},
+      "gallery": ["cincin-top", "cincin-macro"],
+      "details": {
+        "id": ["Tinggi 26 cm", "Untuk bunga kering atau sedikit air", "Ranting di foto tidak termasuk"],
+        "en": ["26 cm tall", "For dried stems or a little water", "Stems shown are not included"],
+        "ko": ["높이 26cm", "마른 꽃이나 적은 양의 물에 적합", "사진 속 가지는 포함되지 않습니다"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "senja",
+      "category": "light",
+      "name": {"id": "Lilin Senja", "en": "Senja Candle", "ko": "슨자 캔들"},
+      "description": {
+        "id": "Lilin kedelai dalam wadah keramik. Setelah habis, cuci dengan air hangat dan pakai wadahnya sebagai cangkir.",
+        "en": "Soy candle in a ceramic cup. When it is finished, rinse the cup with warm water and keep using it.",
+        "ko": "도자기 잔에 담은 소이 캔들. 다 쓴 뒤에는 따뜻한 물로 씻어 잔으로 사용하세요."
+      },
+      "price": 159000,
+      "badges": ["bestseller"],
+      "added": "2026-09-05",
+      "keywords": "candle aroma wangi scent 향초 초",
+      "options": [
+        {"type": "color", "choices": ["butter", "porcelain", "ink"]},
+        {
+          "name": {"id": "Aroma", "en": "Scent", "ko": "향"},
+          "choices": [
+            {"id": "sereh", "label": {"id": "Sereh & jeruk", "en": "Lemongrass & citrus", "ko": "레몬그라스·시트러스"}},
+            {"id": "cendana", "label": {"id": "Cendana", "en": "Sandalwood", "ko": "샌달우드"}},
+            {"id": "polos", "label": {"id": "Tanpa aroma", "en": "Unscented", "ko": "무향"}}
+          ]
+        }
+      ],
+      "images": {"butter": "senja-butter", "porcelain": "senja-porcelain", "ink": "senja-ink"},
+      "gallery": ["senja-top", "senja-macro"],
+      "details": {
+        "id": ["Lilin kedelai 180 g", "Nyala sekitar 35 jam", "Potong sumbu 5 mm sebelum dinyalakan"],
+        "en": ["180 g soy wax", "Burns for about 35 hours", "Trim the wick to 5 mm before lighting"],
+        "ko": ["소이 왁스 180g", "연소 시간 약 35시간", "심지를 5mm로 자른 뒤 켜세요"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "jamur",
+      "category": "light",
+      "name": {"id": "Lampu Meja Jamur", "en": "Jamur Table Lamp", "ko": "자무르 테이블 램프"},
+      "description": {
+        "id": "Kap keramik memantulkan cahaya hangat ke bawah, pas untuk membaca sebelum tidur tanpa membangunkan orang lain.",
+        "en": "The ceramic shade throws warm light downward: enough to read by, without waking anyone else.",
+        "ko": "도자기 갓이 따뜻한 빛을 아래로 모아 줍니다. 옆 사람을 깨우지 않고 책을 읽기에 좋은 밝기."
+      },
+      "price": 890000,
+      "badges": ["new"],
+      "added": "2026-12-14",
+      "keywords": "lamp light lampu tidur 조명 무드등 스탠드",
+      "options": [{"type": "color", "choices": ["persimmon", "butter", "celadon"]}],
+      "images": {"persimmon": "jamur-persimmon", "butter": "jamur-butter", "celadon": "jamur-celadon"},
+      "gallery": ["jamur-top", "jamur-macro"],
+      "details": {
+        "id": ["Termasuk bohlam LED 2700K, 6 W", "Kabel kain 1,8 m dengan peredup", "Tinggi 32 cm"],
+        "en": ["2700K 6 W LED bulb included", "1.8 m fabric cord with dimmer", "32 cm tall"],
+        "ko": ["2700K 6W LED 전구 포함", "디머가 달린 1.8m 패브릭 코드", "높이 32cm"]
+      },
+      "inStock": true
+    },
+    {
+      "slug": "asap",
+      "category": "light",
+      "name": {"id": "Tatakan Dupa Asap", "en": "Asap Incense Dish", "ko": "아삽 인센스 홀더"},
+      "description": {
+        "id": "Piring datar yang menampung semua abu, dengan bola keramik kecil untuk menahan dupa.",
+        "en": "A flat dish that catches all the ash, with a small ceramic ball to hold the stick.",
+        "ko": "재를 모두 받아 주는 납작한 접시와, 향을 꽂아 두는 작은 도자기 구슬."
+      },
+      "price": 115000,
+      "added": "2026-11-03",
+      "keywords": "incense dupa aroma 인센스 향꽂이",
+      "options": [{"type": "color", "choices": ["ink", "celadon"]}],
+      "images": {"ink": "asap-ink", "celadon": "asap-celadon"},
+      "gallery": ["asap-top", "asap-macro"],
+      "details": {
+        "id": ["Diameter 14 cm", "Untuk dupa batang hingga 3 mm", "Termasuk 10 batang dupa cendana"],
+        "en": ["14 cm across", "Holds sticks up to 3 mm thick", "Comes with 10 sandalwood sticks"],
+        "ko": ["지름 14cm", "두께 3mm 이하의 스틱향용", "샌달우드 향 10개 포함"]
+      },
+      "inStock": false
+    },
+    {
+      "slug": "hadiah",
+      "category": "light",
+      "name": {"id": "Kotak Hadiah Teduh", "en": "Teduh Gift Box", "ko": "트두 선물 상자"},
+      "description": {
+        "id": "Mug Pagi 250 ml dan Lilin Senja dalam satu kotak, sudah dibungkus pita. Kami tuliskan kartu ucapan dari Anda.",
+        "en": "A 250 ml Pagi mug and a Senja candle in one ribboned box. We will handwrite your card.",
+        "ko": "파기 머그 250ml와 슨자 캔들을 리본 상자에 담았습니다. 카드는 손글씨로 적어 드립니다."
+      },
+      "price": 295000,
+      "salePrice": 265000,
+      "badges": ["promo"],
+      "added": "2026-11-25",
+      "keywords": "gift kado hampers present 선물",
+      "options": [{"type": "color", "choices": ["persimmon", "cobalt", "celadon"]}],
+      "images": {"persimmon": "hadiah-persimmon", "cobalt": "hadiah-cobalt", "celadon": "hadiah-celadon"},
+      "gallery": ["hadiah-top", "hadiah-macro"],
+      "details": {
+        "id": ["Tulis isi kartu di kolom catatan saat memesan", "Lilin tanpa aroma, warna porselen", "Kotak 22 × 20 × 12 cm"],
+        "en": ["Put your card message in the order note", "The candle is unscented, in porcelain", "Box measures 22 × 20 × 12 cm"],
+        "ko": ["카드 문구는 주문 메모에 적어 주세요", "캔들은 무향, 백자색입니다", "상자 크기 22 × 20 × 12cm"]
+      },
+      "inStock": true
+    }
+  ],
+  "music": {
+    "dayStartsAt": "06:00",
+    "nightStartsAt": "18:00",
+    "day": [
+      {"title": "Teras Pagi", "artist": "Kala Teduh", "file": "day-1-teras-pagi.mp3"},
+      {"title": "Jendela Terbuka", "artist": "Kala Teduh", "file": "day-2-jendela-terbuka.mp3"}
+    ],
+    "night": [
+      {"title": "Lampu Terakhir", "artist": "Kala Teduh", "file": "night-1-lampu-terakhir.mp3"},
+      {"title": "Hujan Jauh", "artist": "Kala Teduh", "file": "night-2-hujan-jauh.mp3"}
+    ]
+  }
+}
