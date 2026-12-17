@@ -98,16 +98,20 @@ Upload the **contents of `site/`** to any static host: GitHub Pages, Netlify, Cl
 
 ## Measured
 
-Lighthouse 13, 17 December 2026, against `python3 -m http.server` (no compression) on a busy 11 GB server. "Mobile" is Lighthouse's simulated mid-range phone on slow 4G.
+Lighthouse 13.9, 17 December 2026. "Mobile" is Lighthouse's simulated mid-range phone on slow 4G.
+
+**The live demo on GitHub Pages** (compressed, one run each):
 
 | Page | Performance | Accessibility | Best practices | SEO | First paint | Largest paint | Blocking | Layout shift | Transfer |
 |---|---|---|---|---|---|---|---|---|---|
-| Home, mobile (median of 6) | 98 | 100 | 100 | 100 | 0.9 s | 1.8 s | 155 ms | 0 | 814 KB |
-| Product page, mobile | 97 | 100 | 100 | 100 | 1.1 s | 2.5 s | 60 ms | 0 | 823 KB |
-| Home, desktop | 100 | 100 | 100 | 100 | 0.3 s | 0.4 s | 0 ms | 0 | 540 KB |
-| Product page, desktop | 100 | 100 | 100 | 100 | 0.3 s | 0.5 s | 0 ms | 0 | 589 KB |
+| Home, mobile | 97 | 100 | 100 | 100 | 1.0 s | 1.2 s | 190 ms | 0 | 713 KB |
+| Product page, mobile | 100 | 100 | 100 | 100 | 1.0 s | 1.4 s | 60 ms | 0 | 718 KB |
+| Home, desktop | 100 | 100 | 100 | 100 | 0.4 s | 0.4 s | 0 ms | 0 | 438 KB |
+| Product page, desktop | 100 | 100 | 100 | 100 | 0.3 s | 0.3 s | 0 ms | 0 | 484 KB |
 
-The six mobile home runs scored 86, 96, 98, 98, 99 and 99. The 86 came while other jobs were using the processor.
+**From the folder**, with `python3 -m http.server` (no compression): the home page on mobile scored 86, 96, 98, 98, 99 and 99 in six runs (median 98). The 86 came while other jobs were using the processor.
+
+Most of the transfer is photos. After the page is ready, the service worker also saves the small product photos for offline use, and part of that is included in these figures.
 
 ## Technology, and why
 
